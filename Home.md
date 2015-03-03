@@ -5,6 +5,7 @@ Welcome to the getRealScripts wiki!
 
 # Current State
 * Working on duplicate issues
+* 03/02/2015 sent status update on surveys entered. 
 
 
 # Upcoming
