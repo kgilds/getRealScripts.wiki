@@ -7,3 +7,9 @@
 3. Write Script analyze data.
 
 4. Duplicate Girl Codes. 
+
+### Wish List
+
+1. Shiny App
+
+2. Qualitative Analysis
