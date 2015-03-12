@@ -1,6 +1,6 @@
 ### To Do
 
-1. Finish Q2 data management
+1. ~~Finish Q2 data management~~
 
 2. Write Script to merge Q1 and Q2
 
