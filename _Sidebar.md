@@ -1,12 +1,14 @@
 ### To Do
 
-1. ~~Finish Q2 data management~~
+*  ~~Finish Q2 data management~~
 
-2. Write Script to merge Q1 and Q2
+* Page with potential concerns. 
 
-3. Write Script analyze data.
+*  Write Script to merge Q1 and Q2
 
-4. Duplicate Girl Codes. 
+*  Write Script analyze data.
+
+*  Duplicate Girl Codes. 
 
 ### Wish List
 
