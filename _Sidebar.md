@@ -12,7 +12,7 @@
      3. Upload to Sqlite. 
 
 ### Wish list
-                          ^
+                          
 1. Shiny App
 
 2. Qualitative Analysis
