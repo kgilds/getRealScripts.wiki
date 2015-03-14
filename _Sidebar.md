@@ -4,14 +4,15 @@
 
 * Page with potential concerns. 
 
-*  Write Script to merge Q1 and Q2
+*  ~~Write Script to merge Q1 and Q2~~
 
-*  Write Script analyze data.
+*  Upload data to Sqllite |
+     1. May need to convert to a table to remove NA
+     2. Convert to data frame
+     3. Upload to Sqlite. 
 
-*  Duplicate Girl Codes. 
-
-### Wish List
-
+### Wish list
+                          ^
 1. Shiny App
 
 2. Qualitative Analysis
