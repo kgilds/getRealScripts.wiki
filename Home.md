@@ -4,12 +4,17 @@ Welcome to the getRealScripts wiki!
 [Trello Board](https://trello.com/b/Ph8de51m/get-real-my-2014-2015)
 
 ### Current State
-* Working on duplicate issues
+*~~Working on duplicate issues~~
+* Grade data, matching grade data, update Trello Board
+* 
 * 03/02/2015 sent status update on surveys entered. 
 
 
+
 ### 03/14/2015
-May need to dcast data or alter data management script to capture unmelted data. 
+~~May need to dcast data or alter data management script to capture unmelted data.~~
+For what ever reason I could not get data from r to sqlite. This may have worked for the best.
+Managed to merge q1 and q2 reading. Managed to convert the grade factors back to numeric and make a column to subtract the difference.  
 
 
 ### Upcoming
