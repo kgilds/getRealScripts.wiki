@@ -3,6 +3,12 @@ Welcome to the getRealScripts wiki!
 
 [Trello Board](https://trello.com/b/Ph8de51m/get-real-my-2014-2015)
 
+### Upcoming
+Status Report 
+
+
+### Due Dates
+
 ### Current State
 *~~Working on duplicate issues~~
 * Grade data, matching grade data, update Trello Board
@@ -18,8 +24,3 @@ Managed to merge q1 and q2 reading. Managed to convert the grade factors back to
 This did not work for analysis purposes. 
 
 
-### Upcoming
-Status Report 
-
-
-### Due Dates
