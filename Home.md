@@ -15,6 +15,7 @@ Status Report
 * 03/02/2015 sent status update on surveys entered. 
 
 ### 03/15/2015
+*Resolved*
 For what ever reason I could not get data from r to sqlite. This may have worked for the best.
 Managed to merge q1 and q2 reading. Managed to convert the grade factors back to numeric and make a column to subtract the difference.  
 
