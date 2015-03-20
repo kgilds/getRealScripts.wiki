@@ -14,6 +14,9 @@ Status Report
 * Grade data, matching grade data, update Trello Board
 * 03/02/2015 sent status update on surveys entered. 
 
+### 03/19/2015
+Issue below resolved. On sqlite problem I forgot to put the sqllite file extension.  Verified that factor conversion made sense. 
+
 ### 03/15/2015
 **Resolved**
 For what ever reason I could not get data from r to sqlite. This may have worked for the best.
