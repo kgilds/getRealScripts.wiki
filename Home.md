@@ -14,6 +14,9 @@ Status Report
 * Grade data, matching grade data, update Trello Board
 * 03/02/2015 sent status update on surveys entered. 
 
+### 03/21/2015
+What a mess! May need to change data type for other academic data. Write a line of code that works everyday until it is complete. 
+
 ### 03/19/2015
 Issue below resolved. On sqlite problem I forgot to put the sqllite file extension.  Verified that factor conversion made sense. 
 
