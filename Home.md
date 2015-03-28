@@ -15,8 +15,8 @@ Status Report
 * 03/02/2015 sent status update on surveys entered. 
 
 ### 03/28/2015  Status Report
-1. ~Create Sqlite database~
-2. ~Q1 Script Data Management & upload to Sqlite~
+1. ~~Create Sqlite database~~
+2. ~~Q1 Script Data Management & upload to Sqlite~~
 3. Q2 script Data Management & Upload to sqlite
 4. Create Sqlviews
 5. Run Analysis Script
