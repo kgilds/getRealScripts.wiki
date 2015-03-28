@@ -14,6 +14,14 @@ Status Report
 * Grade data, matching grade data, update Trello Board
 * 03/02/2015 sent status update on surveys entered. 
 
+### 03/28/2015  Status Report
+1. ~Create Sqlite database~
+2. ~Q1 Script Data Management & upload to Sqlite~
+3. Q2 script Data Management & Upload to sqlite
+4. Create Sqlviews
+5. Run Analysis Script
+6. Create Report Script. 
+
 ### 03/21/2015
 What a mess! May need to change data type for other academic data. Write a line of code that works everyday until it is complete. 
 
@@ -29,5 +37,4 @@ Managed to merge q1 and q2 reading. Managed to convert the grade factors back to
 ### 03/14/2015
 ~~May need to dcast data or alter data management script to capture unmelted data.~~
 This did not work for analysis purposes. 
-
 
