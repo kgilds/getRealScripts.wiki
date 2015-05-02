@@ -5,7 +5,9 @@ Welcome to the getRealScripts wiki!
 
 ### Upcoming
 Verify grades from Quarter to Semester
+
 Finish Grade Analysis Filters
+
 Code Book
 ~~Progress Report~~
 
