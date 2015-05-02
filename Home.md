@@ -4,7 +4,10 @@ Welcome to the getRealScripts wiki!
 [Trello Board](https://trello.com/b/Ph8de51m/get-real-my-2014-2015)
 
 ### Upcoming
-Status Report 
+Verify grades from Quarter to Semester
+Finish Grade Analysis Filters
+Code Book
+~~Progress Report~~
 
 
 ### Due Dates
