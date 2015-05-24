@@ -4,9 +4,16 @@ Welcome to the getRealScripts wiki!
 [Trello Board](https://trello.com/b/Ph8de51m/get-real-my-2014-2015)
 
 ### Upcoming
-Verify grades from Quarter to Semester
 
-Finish Grade Analysis Filters
+1. Girl Code Report
+
+2. Code Book
+
+3. Comparing data from last year
+
+~~Verify grades from Quarter to Semester~~
+
+~~Finish Grade Analysis Filters~~
 
 Code Book
 ~~Progress Report~~
@@ -26,6 +33,8 @@ Code Book
 4. ~~Create Sqlviews~~
 5. ~~Run Analysis Script~~
 6. Create Report Script. 
+
+
 
 ### 03/21/2015
 **Resolved** What a mess! May need to change data type for other academic data. Write a line of code that works everyday until it is complete. 
