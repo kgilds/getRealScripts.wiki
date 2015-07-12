@@ -5,11 +5,18 @@ Welcome to the getRealScripts wiki!
 
 ### Upcoming
 
-1. Girl Code Report
+Check the Q4 and Q3 for GirlCode issue.
 
-2. Code Book
+Add in Q4  from Q2.
 
-3. Comparing data from last year
+Find matches Q4 & Q1
+then         Q4 & Q2
+then         Q1 & Q3 ?
+
+Run analysis scrips
+
+GGPLOT in girlSurvey if time. 
+
 
 ~~Verify grades from Quarter to Semester~~
 
